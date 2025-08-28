@@ -25,7 +25,7 @@
 body {
   overflow: hidden;
 
-  font: var(--text);
+  font:  var(--text);
   color: var(--text-secondary);
 }
 
@@ -35,5 +35,5 @@ h1, h2 {
 
 img {
   max-width: 100%;
-  height: auto;
+  height:    auto;
 }
